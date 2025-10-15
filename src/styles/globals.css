@@ -1,0 +1,9 @@
+@import url("./fonts.css");
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Montserrat", sans-serif;
+}
+
+
